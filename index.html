@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A bright, interactive bilingual English learning website for kids: Levels 1, 2, 3 and 4 with vocabulary, reading, speaking, listening and grammar practice." />
+  <title>BrightKids English Club | Levels 1–4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="floating-cloud cloud-one">☁️</div>
+  <div class="floating-cloud cloud-two">☁️</div>
+  <div class="floating-cloud cloud-three">☁️</div>
+
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="BrightKids English Club home">
+        <span class="brand-badge">🌈</span>
+        <span>
+          <strong>BrightKids</strong>
+          <small data-i18n="brandSubtitle">English Club</small>
+        </span>
+      </a>
+      <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#levels" data-i18n="navLevels">Levels</a>
+        <a href="#practice" data-i18n="navPractice">Practice</a>
+        <a href="#parents" data-i18n="navParents">Parents</a>
+        <a href="#pricing" data-i18n="navUnlock">Unlock</a>
+        <button class="language-toggle" id="languageToggle" type="button" aria-label="Change language">🇻🇳 Tiếng Việt</button>
+        <a class="nav-cta" href="https://zalo.me/0869030372" target="_blank" rel="noreferrer" data-i18n="navZalo">Zalo: 0869030372</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="hero-copy">
+        <div class="pill" data-i18n="heroPill">✨ 50% Free Kids English Practice</div>
+        <h1 data-i18n="heroTitle">Make English feel like a colorful adventure. 🚀</h1>
+        <p class="hero-text" data-i18n="heroText">A fun, professional, parent-friendly learning website for Levels 1, 2, 3 and 4. Children can learn words, listen, read, speak, write and complete interactive exercises.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#practice" data-i18n="startFree">Start Free Practice 🎯</a>
+          <a class="secondary-button" href="#pricing" data-i18n="unlockMore">Unlock More ⭐</a>
+        </div>
+        <div class="trust-row" aria-label="Highlights">
+          <span data-i18n="trust1">🧠 Skill-based</span>
+          <span data-i18n="trust2">🎮 Interactive</span>
+          <span data-i18n="trust3">👨‍👩‍👧 Parent-ready</span>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Cartoon learning scene">
+        <div class="sun">☀️</div>
+        <div class="mascot">
+          <div class="mascot-face">🦉</div>
+          <div class="speech-bubble" data-i18n="speechBubble">Hello! Let’s learn! 💬</div>
+        </div>
+        <div class="mini-board">
+          <span>A B C</span>
+          <strong data-i18n="miniBoardTitle">Level Up!</strong>
+          <small data-i18n="miniBoardSmall">Words • Stories • Games</small>
+        </div>
+        <div class="stars">⭐ ✨ 🌟 ✨ ⭐</div>
+      </div>
+    </section>
+
+    <section class="notice-wrap">
+      <div class="notice-card">
+        <strong data-i18n="noticeTitle">Important note:</strong>
+        <span data-i18n="noticeText"> This is an original supplementary English learning website. It is designed around beginner primary ESL skills and is not an official Cambridge product or affiliated with Cambridge University Press & Assessment.</span>
+      </div>
+    </section>
+
+    <section class="section-pad feature-grid" id="parents">
+      <article class="feature-card">
+        <span class="feature-icon">📚</span>
+        <h2 data-i18n="feature1Title">Learn by level</h2>
+        <p data-i18n="feature1Text">Children move from simple words and sentences to longer reading, grammar, speaking and writing tasks.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon">🎧</span>
+        <h2 data-i18n="feature2Title">Listen & speak</h2>
+        <p data-i18n="feature2Text">Built-in text-to-speech buttons help learners hear the sentences and repeat with confidence.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon">🏆</span>
+        <h2 data-i18n="feature3Title">Progress rewards</h2>
+        <p data-i18n="feature3Text">Kids earn stars and badges. Progress is saved in the browser using local storage.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon">🔐</span>
+        <h2 data-i18n="feature4Title">Free + premium</h2>
+        <p data-i18n="feature4Text">Half the activities are free. Parents can contact on Zalo to unlock the full practice pack.</p>
+      </article>
+    </section>
+
+    <section class="section-pad" id="levels">
+      <div class="section-heading">
+        <span class="pill" data-i18n="pathwayPill">🎒 Level Pathway</span>
+        <h2 data-i18n="pathwayTitle">Choose your child’s learning level</h2>
+        <p data-i18n="pathwayText">Each level includes vocabulary, grammar, reading, listening, speaking and writing practice.</p>
+      </div>
+      <div class="level-grid" id="levelCards"></div>
+    </section>
+
+    <section class="section-pad practice-shell" id="practice">
+      <div class="section-heading left-heading">
+        <span class="pill" data-i18n="practicePill">🎮 Interactive Practice</span>
+        <h2 data-i18n="practiceTitle">Free activities children can do now</h2>
+        <p data-i18n="practiceText">Select a level, choose a free lesson, listen to the story, learn new words and answer questions.</p>
+      </div>
+
+      <div class="practice-layout">
+        <aside class="lesson-panel">
+          <h3 data-i18n="pickLevel">Pick a Level 🌟</h3>
+          <div class="level-tabs" id="levelTabs"></div>
+          <div class="score-card">
+            <span data-i18n="myStars">My Stars</span>
+            <strong id="starScore">0 ⭐</strong>
+            <button id="resetProgress" class="ghost-button" data-i18n="resetProgress">Reset progress</button>
+          </div>
+        </aside>
+
+        <section class="activity-panel" aria-live="polite">
+          <div class="activity-top">
+            <div>
+              <span class="pill" id="activityLevelLabel">Level 1</span>
+              <h3 id="activityTitle">Choose an activity</h3>
+            </div>
+            <button class="listen-button" id="listenButton" data-i18n="listenButton">🔊 Listen</button>
+          </div>
+
+          <div class="activity-tabs" id="activityTabs"></div>
+
+          <div class="activity-content">
+            <div class="story-card">
+              <h4 data-i18n="miniStory">Mini Story 📖</h4>
+              <p id="storyText"></p>
+            </div>
+            <div class="word-cloud" id="wordCloud"></div>
+            <div id="exerciseArea" class="exercise-area"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section-pad premium-section" id="pricing">
+      <div class="premium-copy">
+        <span class="pill" data-i18n="premiumPill">🔐 Unlock More Practice</span>
+        <h2 data-i18n="premiumTitle">Keep 50% free. Unlock the full level pack through Zalo.</h2>
+        <p data-i18n="premiumText">Parents can try the free lessons first. For extra worksheets, reading passages, grammar drills, speaking cards, tests and full level access, contact on Zalo.</p>
+        <a class="primary-button" href="https://zalo.me/0869030372" target="_blank" rel="noreferrer" data-i18n="zaloButton">Contact on Zalo: 0869030372 💬</a>
+      </div>
+      <div class="premium-card-stack">
+        <div class="unlock-card free-card">
+          <span data-i18n="freeLabel">FREE</span>
+          <h3 data-i18n="starterAccess">Starter Access</h3>
+          <ul>
+            <li data-i18n="free1">✅ Level 1–4 preview lessons</li>
+            <li data-i18n="free2">✅ Vocabulary cards</li>
+            <li data-i18n="free3">✅ Story + quiz</li>
+            <li data-i18n="free4">✅ Listening button</li>
+          </ul>
+        </div>
+        <div class="unlock-card pro-card">
+          <span data-i18n="premiumLabel">PREMIUM</span>
+          <h3 data-i18n="fullPack">Full Practice Pack</h3>
+          <ul>
+            <li data-i18n="pro1">⭐ More exercises</li>
+            <li data-i18n="pro2">⭐ More grammar drills</li>
+            <li data-i18n="pro3">⭐ Parent progress sheet</li>
+            <li data-i18n="pro4">⭐ Printable worksheets</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad testimonial-section">
+      <div class="section-heading">
+        <span class="pill" data-i18n="parentPill">💛 Parent Friendly</span>
+        <h2 data-i18n="parentTitle">Designed to sell trust, fun and learning</h2>
+      </div>
+      <div class="testimonial-grid">
+        <article>
+          <span>👩‍👦</span>
+          <p data-i18n="testimonial1">“My child can practice vocabulary and sentences in a playful way.”</p>
+        </article>
+        <article>
+          <span>👨‍🏫</span>
+          <p data-i18n="testimonial2">“The level structure makes it easy for teachers and parents to guide learning.”</p>
+        </article>
+        <article>
+          <span>🧒</span>
+          <p data-i18n="testimonial3">“Stars, colors and cute characters make English feel less scary.”</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>BrightKids English Club 🌈</strong>
+      <p data-i18n="footerText">Original kids English learning website for Levels 1–4.</p>
+    </div>
+    <div>
+      <a href="https://zalo.me/0869030372" target="_blank" rel="noreferrer" data-i18n="footerZalo">Unlock via Zalo: 0869030372</a>
+      <a href="#top" data-i18n="backTop">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Great job! ⭐</div>
+  <script src="app.js"></script>
+</body>
+</html>
